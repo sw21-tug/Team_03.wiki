@@ -2,7 +2,7 @@
 POST /user/login
 `
 {
- username: user@mail.com
+ username: user@mail.com,
  password: secret
 }
 `
@@ -10,7 +10,7 @@ POST /user/login
 Response
 `
 {
- status: "OK"
+ status: "OK",
  userID: 1
 }
 `
