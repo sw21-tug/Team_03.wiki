@@ -23,7 +23,7 @@
 + value
 
 ## Rating To Receip
-+id
++ id
 + rating_id
 + receip_id
 
