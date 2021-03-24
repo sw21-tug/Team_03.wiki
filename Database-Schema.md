@@ -8,6 +8,7 @@
 ## Receip
 + id
 + name
++ working_steps
 
 ## Ingredient
 + id
