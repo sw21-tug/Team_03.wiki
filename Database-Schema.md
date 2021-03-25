@@ -8,7 +8,11 @@
 ## Receip
 + id
 + name
-+ working_steps
++ preptime
++ difficulty
++ instructions
+(ingredients added via IngredientToReceip table)
++ created_at
 
 ## Ingredient
 + id
@@ -18,14 +22,15 @@
 + id
 + ingredient_id
 + receip_id
++ amount (ml, g, pieces, ...)
 
 ## Rating
 + id
-+ value
-
-## RatingToReceip
-+ id
-+ rating_id
++ value (0 - 5 stars)
++ user_id
 + receip_id
 
-TODO
+# Favorites/Likes
++ id
++ user_id
++ receip_id
