@@ -8,6 +8,7 @@
 + id
 + name
 + password
++ role
 
 ## Receip
 + id
