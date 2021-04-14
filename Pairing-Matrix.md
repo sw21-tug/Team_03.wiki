@@ -15,9 +15,12 @@ Dev 8: Staubmann, Christoph
 | :---        |    :----:   |    :----:   |    :----:   |    :----:   |    :----:   |    :----:   |    :----:   |    :----:   |
 | Dev 1       | X           | 04:00       | HH:MM       | HH:MM       | HH:MM       | HH:MM       | HH:MM       | HH:MM       |
 | Dev 2       | 04:00       | X           | HH:MM       | HH:MM       | HH:MM       | HH:MM       | HH:MM       | HH:MM       |
-| Dev 3       | HH:MM       | HH:MM       | X           | HH:MM       | HH:MM       | HH:MM       | HH:MM       | HH:MM       |
-| Dev 4       | HH:MM       | HH:MM       | HH:MM       | X           | HH:MM       | HH:MM       | 04:00       | HH:MM       |
+| Dev 3 *     | HH:MM       | HH:MM       | X           | 04:00       | HH:MM       | HH:MM       | 04:00       | HH:MM       |
+| Dev 4 *     | HH:MM       | HH:MM       | 04:00       | X           | HH:MM       | HH:MM       | 04:00       | HH:MM       |
 | Dev 5       | HH:MM       | HH:MM       | HH:MM       | HH:MM       | X           | 04:00       | HH:MM       | HH:MM       |
 | Dev 6       | HH:MM       | HH:MM       | HH:MM       | HH:MM       | 04:00       | X           | HH:MM       | HH:MM       |
-| Dev 7       | HH:MM       | HH:MM       | HH:MM       | 04:00       | HH:MM       | HH:MM       | X           | HH:MM       |
+| Dev 7 *     | HH:MM       | HH:MM       | 04:00       | 04:00       | HH:MM       | HH:MM       | X           | HH:MM       |
 | Dev 8       | HH:MM       | HH:MM       | HH:MM       | HH:MM       | HH:MM       | HH:MM       | HH:MM       | X           |
+
+
+* - 3er Gruppe da Dev 8 krank
