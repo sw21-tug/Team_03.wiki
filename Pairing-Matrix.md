@@ -23,4 +23,4 @@ Dev 8: Staubmann, Christoph
 | Dev 8       | HH:MM       | HH:MM       | HH:MM       | HH:MM       | HH:MM       | HH:MM       | HH:MM       | X           |
 
 
-* - 3er Gruppe da Dev 8 krank
+* 3er Gruppe da Dev 8 krank
