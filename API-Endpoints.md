@@ -35,6 +35,7 @@ Response
 POST /add-recipe
 `
 {
+ user_id: <int>,
  name: <string>,
  preptime_minutes: <int>,
  difficulty: <int>,
@@ -88,6 +89,7 @@ Response
 POST /change-password
 `
 {
+ user_id: <int>,
  old_password_hash: <str>,
  new_password_hash: <str>
 }
