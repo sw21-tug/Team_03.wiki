@@ -80,7 +80,9 @@ Response
     difficulty: <int>,
     instruction: <str>,
     creation_time: <datetime>,
-    creator_username: <str>
+    creator_username: <str>,
+    ingredient_names: <list<str>>,
+    average_rating, <int>
   }
 ]
 `
