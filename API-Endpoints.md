@@ -10,7 +10,8 @@ POST /register
 Response
 `
 {
- success: <bool>
+ success: <bool>,
+ message: <str>
 }
 `
 
@@ -27,7 +28,8 @@ POST /login
 Response
 `
 {
- user_id: <int>
+ user_id: <int>,
+ message: <str>
 }
 `
 
@@ -47,7 +49,8 @@ POST /add-recipe
 Response
 `
 {
- success: <bool>
+ success: <bool>,
+ message: <str>
 }
 `
 
@@ -64,7 +67,8 @@ POST /rate-recipe
 Response
 `
 {
- success: <bool>
+ success: <bool>,
+ message: <str>
 }
 `
 
@@ -100,7 +104,8 @@ POST /change-password
 Response
 `
 {
- success: <bool>
+ success: <bool>,
+ message: <str>
 }
 `
 
@@ -116,7 +121,8 @@ POST /delete-recipe
 Response
 `
 {
- success: <bool>
+ success: <bool>,
+ message: <str>
 }
 `
 
@@ -132,7 +138,8 @@ POST /like-recipe
 Response
 `
 {
- success: <bool>
+ success: <bool>,
+ message: <str>
 }
 `
 
@@ -148,6 +155,7 @@ POST /like-recipe
 Response
 `
 {
- success: <bool>
+ success: <bool>,
+ message: <str>
 }
 `
