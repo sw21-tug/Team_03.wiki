@@ -135,3 +135,19 @@ Response
  success: <bool>
 }
 `
+
+### Unlike-Recipe
+POST /like-recipe
+`
+{
+ user_id: <int>,
+ recipe_id: <int>
+}
+`
+
+Response
+`
+{
+ success: <bool>
+}
+`
