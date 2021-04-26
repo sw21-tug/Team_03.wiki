@@ -7,10 +7,10 @@
 | Kutschka, Lorenz *     | HH:MM       | HH:MM       | X           | 08:00       | 04:00       | HH:MM       | 08:00       | HH:MM       |
 | Schaffer, Michael *     | HH:MM       | HH:MM       | 08:00       | X           | HH:MM       | HH:MM       | 12:00       | HH:MM       |
 | Schnögl, Bernhard       | HH:MM       | HH:MM       | 04:00       | HH:MM       | X           | 08:00       | HH:MM       | HH:MM       |
-| Schrey, David-Sebastian       | HH:MM       | HH:MM       | HH:MM       | HH:MM       | 08:00       | X           | HH:MM       | 14:00 (+)      |
+| Schrey, David-Sebastian       | HH:MM       | HH:MM       | HH:MM       | HH:MM       | 08:00       | X           | HH:MM       | 14:00 (1)      |
 | Schöllauf, Manuel *     | HH:MM       | HH:MM       | 08:00       | 12:00       | HH:MM       | HH:MM       | X           | HH:MM       |
-| Staubmann, Christoph       | HH:MM       | HH:MM       | HH:MM       | HH:MM       | HH:MM       | 14:00 (+)      | HH:MM       | X           |
+| Staubmann, Christoph       | HH:MM       | HH:MM       | HH:MM       | HH:MM       | HH:MM       | 14:00 (1)      | HH:MM       | X           |
 
 
 * 3er Gruppe da Dev 8 krank
-+ Stunden nachgeholt, wegen Pair-Programming Pflicht
+(1) Stunden nachgeholt, wegen Pair-Programming Pflicht
