@@ -13,4 +13,4 @@
 
 
 * 3er Gruppe da Dev 8 krank
-(1) Stunden nachgeholt, wegen Pair-Programming Pflicht
+* (1) Stunden nachgeholt, wegen Pair-Programming Pflicht
