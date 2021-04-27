@@ -1,3 +1,5 @@
+Base-URL: https://cocktail-recipe-app-backend.herokuapp.com/
+
 ### Register
 POST /register
 `
