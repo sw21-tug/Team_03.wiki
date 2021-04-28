@@ -79,18 +79,21 @@ GET /get-recipes
 
 Response
 `
-[
-  {
-    name: <str>,
-    preptime_minutes: <int>,
-    difficulty: <int>,
-    instruction: <str>,
-    creation_time: <datetime>,
-    creator_username: <str>,
-    ingredient_names: <list<str>>,
-    rating, <float>
-  }
-]
+{
+  Recipes:
+  [
+    {
+      name: <str>,
+      preptime_minutes: <int>,
+      difficulty: <int>,
+      instruction: <str>,
+      creation_time: <datetime>,
+      creator_username: <str>,
+      ingredient_names: <list<str>>,
+      rating, <float>
+    }
+  ]
+}
 `
 
 ### Change-Password
