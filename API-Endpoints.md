@@ -80,7 +80,7 @@ GET /get-recipes
 Response
 `
 {
-  Recipes:
+  recipes:
   [
     {
       name: <str>,
