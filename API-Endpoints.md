@@ -149,7 +149,7 @@ Response
 `
 
 ### Unlike-Recipe
-POST /like-recipe
+POST /unlike-recipe
 `
 {
  user_id: <int>,
