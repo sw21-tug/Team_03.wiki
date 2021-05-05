@@ -89,7 +89,6 @@ Response
       instruction: <str>,
       creation_time: <datetime>,
       creator_username: <str>,
-      ingredient_names: <list<str>>,
       rating, <float>
     }
   ]
@@ -125,7 +124,8 @@ Response
       creation_time: <datetime>,
       creator_username: <str>,
       creator_id: <int>,
-      ingredient_names: <list<str>>,
+      liked: <int>, (0 or 1)
+      isMine: <int>, (0 or 1)
       rating, <float>
     }
   ]
