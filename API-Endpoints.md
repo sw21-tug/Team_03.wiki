@@ -75,7 +75,7 @@ Response
 `
 
 ### Get-Recipes
-GET /get-recipes
+POST /get-recipes
 
 Response
 `
@@ -89,6 +89,41 @@ Response
       instruction: <str>,
       creation_time: <datetime>,
       creator_username: <str>,
+      ingredient_names: <list<str>>,
+      rating, <float>
+    }
+  ]
+}
+`
+
+### Get-Recipe
+POST /get-recipe
+`
+{
+ recipe_id: <int>
+}
+`
+
+Response
+`
+{
+  recipe:
+  [
+    {
+      name: <str>,
+      preptime_minutes: <int>,
+      difficulty: <int>,
+      instruction: <str>,
+      ingredients: [
+      	{
+      	 id: <int>,
+      	 name: <str>,
+      	 amount: <int>	
+      	}
+      ],
+      creation_time: <datetime>,
+      creator_username: <str>,
+      creator_id: <int>,
       ingredient_names: <list<str>>,
       rating, <float>
     }
