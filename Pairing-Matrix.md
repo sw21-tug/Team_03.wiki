@@ -8,7 +8,7 @@
 | Schaffer, Michael *     | HH:MM       | HH:MM       | 08:00       | X           | HH:MM       | 06:00       | 12:00       | HH:MM       |
 | Schnögl, Bernhard       | HH:MM       | HH:MM       | 08:00       | HH:MM       | X           | 08:00       | HH:MM       | 02:00       |
 | Schrey, David-Sebastian       | HH:MM       | HH:MM       | HH:MM       | 06:00       | 08:00       | X           | HH:MM       | 14:00 (1)      |
-| Schöllauf, Manuel *     | 02:00       | 08:00       | 08:00       | 12:00       | HH:MM       | HH:MM       | X           | HH:MM       |
+| Schöllauf, Manuel *     | 06:00       | 08:00       | 08:00       | 12:00       | HH:MM       | HH:MM       | X           | HH:MM       |
 | Staubmann, Christoph       | HH:MM       | HH:MM       | HH:MM       | HH:MM       | 02:00       | 14:00 (1)      | HH:MM       | X           |
 
 
