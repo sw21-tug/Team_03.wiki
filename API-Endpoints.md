@@ -100,7 +100,8 @@ Response
 POST /get-recipe
 `
 {
- recipe_id: <int>
+ recipe_id: <int>,
+ user_id: <int>
 }
 `
 
