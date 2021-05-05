@@ -125,7 +125,8 @@ Response
       creator_username: <str>,
       creator_id: <int>,
       liked: <int>, (0 or 1)
-      isMine: <int>, (0 or 1)
+      is_mine: <int>, (0 or 1),
+      my_rating: <int> (0 = not rated, 1-5)
       rating, <float>
     }
   ]
