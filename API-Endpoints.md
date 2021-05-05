@@ -133,6 +133,21 @@ Response
 }
 `
 
+### Get-Ingredients
+POST /get-ingredients
+
+Response
+`
+{
+  ingredients:
+  [
+    {
+      name: <str>,
+    }
+  ]
+}
+`
+
 ### Change-Password
 POST /change-password
 `
