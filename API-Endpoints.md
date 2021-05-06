@@ -83,6 +83,7 @@ Response
   recipes:
   [
     {
+      id: <int>,
       name: <str>,
       preptime_minutes: <int>,
       difficulty: <int>,
