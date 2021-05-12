@@ -14,6 +14,5 @@
 
 * (0) 3er Gruppe da Dev 8 krank
 * (1) Stunden nachgeholt, wegen Pair-Programming Pflicht
-* (2) 3er Gruppe da Dev 5 abwesend
 
 Gerstbauer Daniel Herbert + Hess Manuel haben zusammen am Backend gearbeitet, deshalb nur Pairprogramming zwischen den beiden
