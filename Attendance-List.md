@@ -1,12 +1,12 @@
 |                            | 24.03.2021 | 14.04.2021 | 21.04.2021 | 28.04.2021 | 05.05.2021 | 12.05.2021 | 19.05.2021 | 26.05.2021 | 02.06.2021 | 09.06.2021 |
 |----------------------------|------------|------------|------------|------------|------------|------------|------------|------------|------------|------------|
-| Reichmann, Oliver          |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |            |            |            |            |            |
-| Umfahrer, Michael          |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |            |            |            |            |            |
-| Hess, Manuel               |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |            |            |            |            |            |
-| Gerstbauer, Daniel Herbert |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |            |            |            |            |            |
-| Kutschka, Lorenz           |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |            |            |            |            |            |
-| Schaffer, Michael          |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |            |            |            |            |            |
-| Schnögl, Bernhard          |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |            |            |            |            |            |
-| Schrey, David-Sebastian    |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |            |            |            |            |            |
-| Schöllauf, Manuel          |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |            |            |            |            |            |
-| Staubmann, Christoph       |      ✓     |      X     |      ✓     |      ✓     |      ✓     |            |            |            |            |            |
+| Reichmann, Oliver          |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |            |            |            |            |
+| Umfahrer, Michael          |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |            |            |            |            |
+| Hess, Manuel               |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |            |            |            |            |
+| Gerstbauer, Daniel Herbert |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |            |            |            |            |
+| Kutschka, Lorenz           |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |            |            |            |            |
+| Schaffer, Michael          |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |            |            |            |            |
+| Schnögl, Bernhard          |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |      X     |            |            |            |            |
+| Schrey, David-Sebastian    |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |            |            |            |            |
+| Schöllauf, Manuel          |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |            |            |            |            |
+| Staubmann, Christoph       |      ✓     |      X     |      ✓     |      ✓     |      ✓     |      ✓     |            |            |            |            |
