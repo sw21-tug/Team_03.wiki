@@ -6,7 +6,7 @@
 | Gerstbauer, Daniel Herbert |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |            |            |            |            |
 | Kutschka, Lorenz           |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |            |            |            |            |
 | Schaffer, Michael          |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |            |            |            |            |
-| Schnögl, Bernhard          |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |      ✓ (1 hour delay)     |            |            |            |            |
+| Schnögl, Bernhard          |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |      ✓ (1,5 hour delay)     |            |            |            |            |
 | Schrey, David-Sebastian    |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |            |            |            |            |
 | Schöllauf, Manuel          |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |      ✓     |            |            |            |            |
 | Staubmann, Christoph       |      ✓     |      X     |      ✓     |      ✓     |      ✓     |      ✓     |            |            |            |            |
