@@ -44,7 +44,7 @@ POST /add-recipe
  preptime_minutes: <int>,
  difficulty: <int>,
  instruction: <str>,
- ingredient_names: <list<str>>
+ ingredients: [{name: <str>, amount: <int>, unit: <str>}]
 }
 `
 
@@ -90,7 +90,34 @@ Response
       instruction: <str>,
       creation_time: <datetime>,
       creator_username: <str>,
-      rating, <float>
+      rating: <float>
+    }
+  ]
+}
+`
+
+### Get-Recipes-By-User
+POST /get-recipes-by-user
+`
+{
+ user_id: <int>
+}
+`
+
+Response
+`
+{
+  recipes:
+  [
+    {
+      id: <int>,
+      name: <str>,
+      preptime_minutes: <int>,
+      difficulty: <int>,
+      instruction: <str>,
+      creation_time: <datetime>,
+      creator_username: <str>,
+      rating: <float>
     }
   ]
 }
@@ -119,7 +146,8 @@ Response
       	{
       	 id: <int>,
       	 name: <str>,
-      	 amount: <int>	
+      	 amount: <int>,
+         unit: <str>	
       	}
       ],
       creation_time: <datetime>,
