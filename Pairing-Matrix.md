@@ -3,9 +3,9 @@
 | Syntax      | Gerstbauer, Daniel Herbert     	| Hess, Manuel   	  | Kutschka, Lorenz     	| Schaffer, Michael   	  | Schnögl, Bernhard   	  | Schrey, David-Sebastian   	  | Schöllauf, Manuel   	  | Staubmann, Christoph   	  |
 | :---        |    :----:   |    :----:   |    :----:   |    :----:   |    :----:   |    :----:   |    :----:   |    :----:   |
 | Gerstbauer, Daniel Herbert       | X           | 16:00       | HH:MM       | HH:MM       | 08:00       | 00:00       | 17:00       | HH:MM       |
-| Hess, Manuel      | 16:00       | X           | 06:00       | 03:00       | HH:MM       | 08:00       | 08:00       | 04:00       |
+| Hess, Manuel      | 16:00       | X           | 06:00       | 07:00       | HH:MM       | 08:00       | 08:00       | 04:00       |
 | Kutschka, Lorenz (0)     | HH:MM       | 06:00       | X           | 08:00       | 08:00       | HH:MM       | 08:00       | 15:00       |
-| Schaffer, Michael (0)     | HH:MM       | 03:00       | 08:00       | X           | 08:00       | 06:00       | 12:00       | HH:MM       |
+| Schaffer, Michael (0)     | HH:MM       | 07:00       | 08:00       | X           | 08:00       | 06:00       | 12:00       | HH:MM       |
 | Schnögl, Bernhard       | 08:00       | HH:MM       | 08:00       | 08:00       | X           | 11:00       | HH:MM       | 06:00       |
 | Schrey, David-Sebastian     | HH:MM       | 08:00       | HH:MM       | 06:00       | 11:00       | X           | HH:MM       | 14:00 (1)      |
 | Schöllauf, Manuel (0)     | 17:00       | 08:00       | 08:00       | 12:00       | HH:MM       | HH:MM       | X           | HH:MM       |
