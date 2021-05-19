@@ -6,7 +6,7 @@
 | Hess, Manuel      | 16:00       | X           | 06:00       | 07:00       | 04:00       | 08:00       | 08:00       | 04:00       |
 | Kutschka, Lorenz (0)     | HH:MM       | 06:00       | X           | 08:00       | 08:00       | HH:MM       | 08:00       | 19:00       |
 | Schaffer, Michael (0)     | 04:00       | 07:00       | 08:00       | X           | 08:00       | 06:00       | 12:00       | HH:MM       |
-| Schnögl, Bernhard       | 08:00       | 04:00       | 08:00       | 08:00       | X           | 11:00       | HH:MM       | 06:00       |
+| Schnögl, Bernhard       | 08:00       | 04:00       | 08:00       | 08:00       | X           | 15:00       | HH:MM       | 06:00       |
 | Schrey, David-Sebastian     | HH:MM       | 08:00       | HH:MM       | 06:00       | 15:00       | X           | 04:00       | 14:00 (1)      |
 | Schöllauf, Manuel (0)     | 17:00       | 08:00       | 08:00       | 12:00       | HH:MM       | 04:00       | X           | HH:MM       |
 | Staubmann, Christoph       | HH:MM       | 04:00       | 19:00       | HH:MM       | 06:00       | 14:00 (1)      | HH:MM       | X           |
