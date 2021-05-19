@@ -123,6 +123,33 @@ Response
 }
 `
 
+### Get-Liked-Recipes-By-User
+POST /get-liked-recipes-by-user
+`
+{
+ user_id: <int>
+}
+`
+
+Response
+`
+{
+  recipes:
+  [
+    {
+      id: <int>,
+      name: <str>,
+      preptime_minutes: <int>,
+      difficulty: <int>,
+      instruction: <str>,
+      creation_time: <datetime>,
+      creator_username: <str>,
+      rating: <float>
+    }
+  ]
+}
+`
+
 ### Get-Recipe
 POST /get-recipe
 `
