@@ -118,7 +118,8 @@ Response
       instruction: <str>,
       creation_time: <datetime>,
       creator_username: <str>,
-      rating: <float>
+      rating: <float>,
+      times_rated: <int>
     }
   ]
 }
@@ -145,7 +146,8 @@ Response
       instruction: <str>,
       creation_time: <datetime>,
       creator_username: <str>,
-      rating: <float>
+      rating: <float>,
+      times_rated: <int>
     }
   ]
 }
