@@ -88,6 +88,14 @@ Response
       preptime_minutes: <int>,
       difficulty: <int>,
       instruction: <str>,
+      ingredients: [
+      	{
+      	 id: <int>,
+      	 name: <str>,
+      	 amount: <int>,
+         unit: <str>	
+      	}
+      ],
       creation_time: <datetime>,
       creator_username: <str>,
       rating: <float>,
