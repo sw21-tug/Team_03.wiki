@@ -2,17 +2,18 @@
 
 | Syntax      | Gerstbauer, Daniel Herbert     	| Hess, Manuel   	  | Kutschka, Lorenz     	| Schaffer, Michael   	  | Schnögl, Bernhard   	  | Schrey, David-Sebastian   	  | Schöllauf, Manuel   	  | Staubmann, Christoph   	  |
 | :---        |    :----:   |    :----:   |    :----:   |    :----:   |    :----:   |    :----:   |    :----:   |    :----:   |
-| Gerstbauer, Daniel Herbert       | X           | 24:00       | HH:MM       | 07:00       | 08:00       | 00:00       | 17:00       | HH:MM       |
-| Hess, Manuel      | 24:00       | X           | 06:00       | 07:00       | 04:00       | 08:00       | 08:00       | 07:00       |
-| Kutschka, Lorenz (0)     | HH:MM       | 06:00       | X           | 08:00       | 08:00       | 03:00       | 08:00       | 19:00       |
-| Schaffer, Michael (0)     | 07:00       | 07:00       | 08:00       | X           | 08:00       | 06:00       | 12:00       | HH:MM       |
-| Schnögl, Bernhard       | 08:00       | 04:00       | 08:00       | 08:00       | X           | 15:00       | 03:00       | 06:00       |
-| Schrey, David-Sebastian     | HH:MM       | 08:00       | 03:00       | 06:00       | 15:00       | X           | 04:00       | 14:00 (1)      |
+| Gerstbauer, Daniel Herbert       | X           | 24:00       | HH:MM       | 07:00       | 08:00       | 04:00       | 17:00       | HH:MM       |
+| Hess, Manuel (2)     | 24:00       | X           | 06:00       | 11:00       | 04:00       | 08:00       | 08:00       | 11:00       |
+| Kutschka, Lorenz (0)     | HH:MM       | 06:00       | X           | 08:00       | 12:00       | 03:00       | 08:00       | 19:00       |
+| Schaffer, Michael (0,2)     | 07:00       | 11:00       | 08:00       | X           | 08:00       | 06:00       | 12:00       | 04:00       |
+| Schnögl, Bernhard       | 08:00       | 04:00       | 12:00       | 08:00       | X           | 15:00       | 03:00       | 06:00       |
+| Schrey, David-Sebastian     | 04:00       | 08:00       | 03:00       | 06:00       | 15:00       | X           | 04:00       | 14:00 (1)      |
 | Schöllauf, Manuel (0)     | 17:00       | 08:00       | 08:00       | 12:00       | 03:00       | 04:00       | X           | HH:MM       |
-| Staubmann, Christoph       | HH:MM       | 07:00       | 19:00       | HH:MM       | 06:00       | 14:00 (1)      | HH:MM       | X           |
+| Staubmann, Christoph (2)      | HH:MM       | 11:00       | 19:00       | 04:00       | 06:00       | 14:00 (1)      | HH:MM       | X           |
 
 
 * (0) 3er Gruppe da Dev 8 krank
 * (1) Stunden nachgeholt, wegen Pair-Programming Pflicht
+* (2) 3er Gruppe da Dev 7 krank
 
 Gerstbauer Daniel Herbert + Hess Manuel haben zusammen am Backend gearbeitet, deshalb nur Pairprogramming zwischen den beiden
