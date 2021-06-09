@@ -44,6 +44,7 @@ POST /add-recipe
  preptime_minutes: <int>,
  difficulty: <int>,
  instruction: <str>,
+ image: <str>,
  ingredients: [{name: <str>, amount: <int>, unit: <str>}]
 }
 `
@@ -99,7 +100,8 @@ Response
       creation_time: <datetime>,
       creator_username: <str>,
       rating: <float>,
-      times_rated: <int>
+      times_rated: <int>,
+      image : <str>
     }
   ]
 }
@@ -127,7 +129,8 @@ Response
       creation_time: <datetime>,
       creator_username: <str>,
       rating: <float>,
-      times_rated: <int>
+      times_rated: <int>,
+      image : <str>
     }
   ]
 }
@@ -155,7 +158,8 @@ Response
       creation_time: <datetime>,
       creator_username: <str>,
       rating: <float>,
-      times_rated: <int>
+      times_rated: <int>,
+      image : <str>
     }
   ]
 }
@@ -194,7 +198,8 @@ Response
       liked: <int>, (0 or 1)
       is_mine: <int>, (0 or 1),
       my_rating: <int> (0 = not rated, 1-5)
-      rating, <float>
+      rating: <float>,
+      image : <str>
     }
   ]
 }
